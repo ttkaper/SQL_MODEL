@@ -1,5 +1,5 @@
 catboost_info/ 
-data.db 
 __pycache__/ 
-venv/ 
 .venv/ 
+__pycache__/
+*.pyc 
