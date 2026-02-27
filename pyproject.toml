@@ -1,0 +1,8 @@
+[project]
+name = "sql_tutorial"
+version = "0.1.0"
+dependencies = [
+    "catboost>=1.2.10",
+    "pandas>=3.0.1",
+    "scikit-learn>=1.8.0",
+]
